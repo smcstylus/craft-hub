@@ -1,0 +1,28 @@
+[package]
+name = "craft-hub-web"
+version.workspace = true
+authors.workspace = true
+homepage.workspace = true
+edition = "2024"
+license = "MIT"
+publish = false
+description = "Craft Hub browser catalog, built with Rust, egui and WebAssembly"
+
+[dependencies]
+anyhow = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+semver = "1"
+url = "2"
+
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+chrono = { version = "0.4", default-features = false, features = ["std"] }
+eframe = { version = "0.32.3", default-features = false, features = ["default_fonts", "glow", "persistence", "web_screen_reader"] }
+egui_extras = { version = "0.32.3", features = ["image", "svg", "http"] }
+image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }
+wasm-bindgen-futures = "0.4"
+web-sys = { version = "0.3", features = ["Window", "Document", "Element", "HtmlCanvasElement", "HtmlElement", "Navigator", "Storage", "Request", "RequestInit", "RequestCache", "Response", "Headers", "AbortController", "AbortSignal", "console"] }
+js-sys = "0.3"
+
+[lints.rust]
+unsafe_code = "forbid"

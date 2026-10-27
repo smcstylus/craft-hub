@@ -1,0 +1,27 @@
+# Licenses and provenance
+
+Craft Hub is an independent Rust implementation released under the MIT license.
+It is not an official ArtCraft distribution and is not affiliated with Adobe.
+
+- **Outfit:** original static fonts from
+  https://github.com/Outfitio/Outfit-Fonts/tree/main/fonts/ttf.
+  The optional upstream variable font in the source assets came from
+  https://github.com/google/fonts/tree/main/ofl/outfit.
+  SIL Open Font License 1.1; the license is included in `assets/Outfit-OFL.txt`.
+- **Downloaded fonts:** each installed family retains its official OFL or LICENSE
+  file and original names. Each font remains under its own license.
+- **Craft application icons:** used without modification to identify applications
+  installed locally or provided by the official repositories. The respective
+  upstream projects retain their rights.
+- **Optional craft-fonts builds:** distributors must include each embedded font's
+  license and the repository's `ATTRIBUTION.md`.
+- **Architecture references:** the storytold Craft applications and
+  https://github.com/storytold/craft-repo-status-app.
+  Craft Hub implements its own manager operations; the status application is not
+  included as a dependency.
+- **Localization convention:** compatible English source keys, three-column TSV
+  catalogs and named placeholders, as documented by WordCraft, PhotoCraft and
+  PdfCraft. Craft Hub's application strings and translations are independently
+  authored.
+
+Rust dependencies are recorded in `Cargo.lock` and retain their respective licenses.

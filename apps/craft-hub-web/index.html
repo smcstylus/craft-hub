@@ -1,0 +1,32 @@
+<!doctype html>
+<!--
+  Craft Hub – page shell of the WebAssembly site.
+
+  @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+  @copyright Copyright (c) 2026 Mihai Calin Simion
+  @license   MIT, see the LICENSE file
+  @link      https://github.com/smcstylus/craft-hub
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="Craft Hub — the Craft application catalog, powered by Rust and WebAssembly.">
+    <title>Craft Hub · Web</title>
+    <!-- Rust release/LTO already optimizes the module. Skip Trunk's older
+         optional Binaryen pass, which rejects current Rust bulk-memory ops. -->
+    <link data-trunk rel="rust" data-wasm-opt="0">
+    <link data-trunk rel="icon" href="../../assets/craft-hub.svg">
+    <style>
+      html,body { margin:0; height:100%; overflow:hidden; background:#f7f8f4; color:#1d2d2a; font:16px sans-serif; }
+      canvas { display:block; width:100%; height:100%; outline:none; }
+      #loading { position:absolute; inset:0; display:grid; place-content:center; text-align:center; padding:24px; }
+      @media(prefers-color-scheme:dark) { html,body { background:#191919; color:#f2f2f2; } }
+    </style>
+  </head>
+  <body>
+    <div id="loading" role="status">Loading Craft Hub… / Se încarcă Craft Hub…</div>
+    <canvas id="craft-hub" aria-label="Craft Hub application catalog"></canvas>
+    <noscript>Craft Hub requires JavaScript and WebAssembly. / Craft Hub necesită JavaScript și WebAssembly.</noscript>
+  </body>
+</html>

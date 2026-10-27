@@ -1,0 +1,323 @@
+# Craft-compatible TSV: context<TAB>English source<TAB>translation
+# Keep EN and RO keys and named placeholders synchronized in every change.
+	‘Published’ means a GitHub release, not guaranteed stability. Versions 0.x are still in development.	«Publicată» înseamnă release GitHub, nu o garanție de stabilitate. Versiunile 0.x sunt încă în dezvoltare.
+	{app} · releases and installations	{app} · versiuni și instalări
+	{count} apps detected	{count} aplicații detectate
+	{count} families	{count} familii
+	↑  Update available	↑  Actualizare disponibilă
+	↻  Check now	↻  Verifică acum
+	{count} apps · photography, design, video, audio and documents	{count} aplicații · fotografie, design, video, audio și documente
+	Interface design, components and prototyping	Design de interfețe, componente și prototipare
+	Alpha · check release notes	Alpha · consultă notele versiunii
+	A home for everything you create.	Un loc pentru tot ce creezi.
+	Aa Bb Cc	Aa Bb Cc
+	Add the {app} MCP server to Codex? A backup will be created.	Adaugi serverul MCP {app} în configurația Codex? Se creează un backup.
+	AI creation	Creație AI
+	All	Toate
+	All categories	Toate categoriile
+	All users	Toți utilizatorii
+	An independent manager, built in Rust.	Manager independent, construit în Rust.
+	An unknown local version is not automatically considered up to date.	O versiune locală necunoscută nu este considerată automat la zi.
+	AppImage, DEB and other installations are detected locally.	AppImage, DEB și alte instalări sunt identificate local.
+	Apps	Aplicații
+	Audio	Audio
+	Audio editing and music production	Editare audio și producție muzicală
+	Availability: check releases	Disponibilitate: verifică versiunile
+	Cancel	Anulează
+	Catalog checked.	Catalog verificat.
+	Change the filter or check the catalog again.	Schimbă filtrul sau verifică din nou catalogul.
+	Compare local versions with compatible packages published on GitHub.	Comparăm versiunile locale cu pachetele compatibile publicate pe GitHub.
+	Computer-aided design and technical drawing	Proiectare asistată de calculator și desen tehnic
+	Confirm action	Confirmă operația
+	Connect Craft CLIs to Codex through MCP to work with the same apps.	Conectează CLI-urile Craft la Codex prin MCP, pentru a lucra cu aceleași aplicații.
+	Connect to Codex	Conectează la Codex
+	Connected	Conectat
+	Connected. Restart Codex after changes.	Conectat. Repornește Codex după modificări.
+	Connections use local stdio processes. Restart your Codex session after changes.	Conexiunile folosesc procese locale stdio. După modificare, repornește sesiunea Codex.
+	Continue	Continuă
+	Craft Hub	Craft Hub
+	Design	Design
+	Details ↗	Detalii ↗
+	Detected versions are up to date.	Totul este la zi pentru versiunile detectate.
+	Disconnect	Deconectează
+	Disconnect {app} from Codex?	Deconectezi {app} din Codex?
+	Discover, install and keep your Craft apps up to date.	Descoperă, instalează și păstrează la zi aplicațiile tale Craft.
+	Display	Decorativ
+	Documents	Documente
+	Downloading fonts and license…	Se descarcă fonturile și licența…
+	Downloading the font preview…	Se descarcă mostra fontului…
+	Early experimental release · builds forthcoming	Versiune experimentală timpurie · distribuții în pregătire
+	Follow system	Limba sistemului
+	Fresh updates. Ready to create.	Mai noi. Gata de lucru.
+	From first idea to final detail.	De la prima idee la ultimul detaliu.
+	Give your idea some character.	Dă-i ideii tale un caracter.
+	Google Fonts	Google Fonts
+	Google Fonts, installed for your user and available in desktop apps.	Google Fonts, instalate pentru utilizatorul tău și disponibile în aplicațiile desktop.
+	Handwriting	Scris de mână
+	IDE for interactive AI image and video creation	IDE pentru creație interactivă de imagini și video cu AI
+	Ideas taking shape.	Idei care prind formă.
+	In development · check release notes	În dezvoltare · verifică notele versiunii
+	Include prereleases	Include versiuni preliminare
+	Install	Instalează
+	Install {app} {version} ({format})? {authorization}	Instalezi {app} {version} ({format})? {authorization}
+	Install family	Instalează familia
+	Install this version	Instalează această versiune
+	Install using this format's package manager	Instalare prin managerul acestui format
+	Installed	Instalat
+	Installed by Hub	Instalate prin Hub
+	Installed on this computer	Instalări pe acest PC
+	Installed only	Doar instalate
+	Interface language	Limba interfeței
+	Inventory loaded. Automatic online checks run hourly.	Inventar încărcat. Verificare online automată la fiecare oră.
+	Loading Google Fonts families…	Se încarcă familiile Google Fonts…
+	Local + GitHub	●  Local + GitHub
+	Local inventory	Inventarul local
+	Local inventory refreshed.	Inventar local actualizat.
+	MCP integrations	Integrări MCP
+	MCP support will be verified when connecting.	Suportul MCP va fi verificat la conectare.
+	Minimal AI creation app for images, video, audio and 3D	Aplicație minimală pentru creație AI: imagini, video, audio și 3D
+	Monospace	Monospațiat
+	More families	Mai multe familii
+	Motion graphics and visual effects	Grafică animată și efecte vizuale
+	No apps in this selection.	Nicio aplicație în această selecție.
+	No cached releases. Check the catalog now.	Niciun release disponibil în cache. Verifică acum catalogul.
+	No compatible updates detected.	Nicio actualizare compatibilă detectată.
+	No compatible updates found. Unknown versions need a manual check.	Nicio actualizare compatibilă găsită. Versiunile necunoscute necesită verificare manuală.
+	No font families to display yet.	Nicio familie de afișat încă.
+	No supported installed MCP CLI detected.	Nu a fost detectat un CLI MCP instalat și compatibil.
+	Official packages · choose your version and format	Pachete oficiale · alegi versiunea și formatul
+	Official repository ↗	Repository oficial ↗
+	ON THIS DEVICE	PE ACEST DISPOZITIV
+	Online data unavailable	Date online indisponibile
+	Open	Deschide
+	Operation completed. Hover for details.	Operație încheiată. Ține cursorul aici pentru detalii.
+	Operation failed. Hover for details.	Operația a eșuat. Ține cursorul aici pentru detalii.
+	Original fonts + their licenses	Fonturi originale + licențele lor
+	Other system / architecture	Alt sistem / arhitectură
+	Package ↗	Pachet ↗
+	Page layout, publishing and visual design	Machetare, publicare și design vizual
+	PDF editing and document tools	Editare PDF și instrumente pentru documente
+	Photo editing, layered images and PSD documents	Editare foto, imagini cu straturi și documente PSD
+	Photography	Fotografie
+	Preparing the operation…	Se pregătește operația…
+	Prerelease	Preliminară
+	Preview font	Previzualizează fontul
+	Preview loaded. Font installation was not changed.	Previzualizare încărcată. Instalarea fontului nu a fost modificată.
+	Published	Publicată
+	Published releases ({count})	Versiuni publicate ({count})
+	RAW photography and digital development	Fotografie RAW și developare digitală
+	Ready. Nothing is installed without your request.	Pregătit. Instalările se fac doar la cererea ta.
+	Release notes	Notele versiunii
+	Release on GitHub ↗	Release pe GitHub ↗
+	Remove	Elimină
+	Remove the {family} family installed by Craft Hub?	Elimini familia {family} instalată prin Craft Hub?
+	Sans Serif	Fără serife
+	Scan this computer again	Scanează din nou PC-ul
+	Search font families…	Caută o familie de fonturi…
+	Search the Craft collection…	Caută în colecția Craft…
+	Serif	Cu serife
+	Slides and presentations	Diapozitive și prezentări
+	Spreadsheets and data processing	Foi de calcul și prelucrarea datelor
+	storytold projects ↗	Proiectele storytold ↗
+	Temporary sample in the interface font	Mostră temporară în fontul interfeței
+	THE CRAFT COLLECTION	COLECȚIA CRAFT
+	The system will request administrator authorization.	Sistemul va cere autorizare de administrator.
+	Uninstall	Dezinstalează
+	Uninstall {app} ({format}) from {path}? Documents and preferences are preserved.	Dezinstalezi {app} ({format}) din {path}? Documentele și preferințele rămân păstrate.
+	Unknown	Necunoscut
+	Unknown version	Versiune necunoscută
+	Update	Actualizează
+	Update {app} to {version} ({format})?	Actualizezi {app} la {version} ({format})?
+	Update {count} installations in their current format?	Actualizezi {count} instalări în formatul lor curent?
+	Update all	Actualizează toate
+	Updates	Actualizări
+	Use ‘Check now’ to load the catalog or change your search.	Folosește «Verifică acum» pentru catalog sau schimbă căutarea.
+	Vector illustration and SVG design	Ilustrație vectorială și design SVG
+	Video	Video
+	Video editing and filmmaking	Montaj video și producție cinematografică
+	View releases	Vezi versiunile
+	What's new	Noutăți
+	Word processing and formatted documents	Procesare de text și documente formatate
+	Working…	Se lucrează…
+	YOUR CREATIVE SPACE	SPAȚIUL TĂU CREATIV
+	Your tools. Your agent's tools.	Instrumentele tale. Și ale agentului.
+	Your user only	Doar utilizatorul tău
+	Display theme	Tema interfeței
+	Install separately	Instalează separat
+	Use system setting	Folosește setarea sistemului
+	Light gray	Gri deschis
+	Dark gray	Gri închis
+	Install {app} {version}	Instalează {app} {version}
+	Install as a separate version	Instalează ca versiune separată
+	Replace the primary installation	Înlocuiește instalarea principală
+	Keeps other versions installed. Separate versions are excluded from Update all.	Păstrează celelalte versiuni instalate. Versiunile separate sunt excluse din «Actualizează toate».
+	Settings and plugins	Setări și pluginuri
+	Copy from	Copiază din
+	Start with a clean profile	Pornește cu un profil nou
+	Also copy plugins and extensions	Copiază și pluginurile și extensiile
+	Copies recognized app folders from XDG config, data and state. The source remains unchanged. Close the source app before copying.	Copiază directoarele recunoscute ale aplicației din configurările, datele și starea XDG. Sursa rămâne neschimbată. Închide aplicația sursă înainte de copiere.
+	Older versions may not understand newer settings or plugins. External plugin locations and non-XDG settings are not migrated; this profile is not a sandbox.	Versiunile vechi pot fi incompatibile cu setări sau pluginuri mai noi. Locațiile externe de pluginuri și setările din afara XDG nu sunt migrate; profilul nu este un mediu complet izolat.
+	Removing a separate version retains its profile. Reinstalling the same version reuses that profile.	Dezinstalarea unei versiuni separate păstrează profilul. Reinstalarea aceleiași versiuni refolosește acel profil.
+	Replaces the primary executable, with a backup. Existing settings remain in place. Choosing an older release is a downgrade.	Înlocuiește executabilul principal, cu backup. Setările existente rămân pe loc. Alegerea unei versiuni mai vechi înseamnă un downgrade.
+	DEB packages cannot coexist under the same package name. Choose AppImage for a separate version.	Pachetele DEB nu pot coexista sub același nume de pachet. Alege AppImage pentru o versiune separată.
+	Separate version · pinned	Versiune separată · fixată
+	About Craft Hub	Despre Craft Hub
+	About	Despre
+	Contributors	Contributori
+	Models	Modele
+	Version {version}	Versiunea {version}
+	Close	Închide
+	Credits included with this build.	Credite incluse în această versiune.
+	Your creative tools, in one place.	Instrumentele tale creative, într-un singur loc.
+	A free, open-source desktop manager for Craft apps, updates, Google Fonts and local MCP connections. Built in Rust with egui/eframe.	Un manager desktop gratuit, cu sursă deschisă, pentru aplicații Craft, actualizări, Google Fonts și conexiuni MCP locale. Dezvoltat în Rust cu egui/eframe.
+	An independent project. Not an official ArtCraft or Adobe product.	Un proiect independent. Nu este un produs oficial ArtCraft sau Adobe.
+	Project maintainer on GitHub ↗	Responsabilul proiectului pe GitHub ↗
+	MIT License · Copyright © 2026 Craft Hub contributors	Licență MIT · Drepturi de autor © 2026 contributorii Craft Hub
+	Licenses and acknowledgements	Licențe și mulțumiri
+	Craft Hub: MIT. Interface font: Outfit, SIL Open Font License 1.1. Craft app icons and dependencies retain their respective licenses.	Craft Hub: MIT. Fontul interfeței: Outfit, SIL Open Font License 1.1. Pictogramele aplicațiilor Craft și dependențele își păstrează licențele proprii.
+	Craft Hub license (original English text)	Licența Craft Hub (text original în engleză)
+	Third-party notices (original English text)	Mențiuni despre terți (text original în engleză)
+	Outfit font license (original English text)	Licența fontului Outfit (text original în engleză)
+	Project author and maintainer	Autorul și responsabilul proiectului
+	Username	Nume de utilizator
+	Display name	Nume afișat
+	Real name	Nume real
+	AI development credits	Credite AI pentru dezvoltare
+	Model attribution supplied by the project maintainer.	Atribuirea modelului este furnizată de responsabilul proiectului.
+	Development assistance	Asistență pentru dezvoltare
+	These are development credits, not a model selector. Craft Hub does not connect to an AI model from this tab.	Acestea sunt credite pentru dezvoltare, nu un selector de modele. Craft Hub nu se conectează la un model AI din acest tab.
+
+	Dark green	Verde închis
+	Latest published: {version} · {date}	Ultima versiune publicată: {version} · {date}
+	Date unavailable	Dată indisponibilă
+	Refresh release history	Reverifică istoricul versiunilor
+	Loading release history…	Se încarcă istoricul versiunilor…
+	History loads only for this app. Cached releases remain available if the check fails.	Istoricul se încarcă doar pentru această aplicație. Versiunile din cache rămân disponibile dacă verificarea eșuează.
+	History check failed; showing cached releases.	Verificarea istoricului a eșuat; se afișează versiunile din cache.
+	Size unavailable	Dimensiune indisponibilă
+	Update status is incomplete.	Starea actualizărilor este incompletă.
+	Published releases · all apps	Versiuni publicate · toate aplicațiile
+	Repository commits and tags without a published release are not installable updates.	Modificările din cod și etichetele fără o versiune publicată nu sunt actualizări instalabile.
+	No published release	Nicio versiune publicată
+	GitHub releases ↗	Versiuni pe GitHub ↗
+	Cached data · online check failed	Date din cache · verificarea online a eșuat
+	Check warning · hover for details	Avertisment la verificare · detalii la trecerea cursorului
+	Showing {count} of {total} apps	Se afișează {count} din {total} aplicații
+	Show all apps	Arată toate aplicațiile
+	Some checks failed. Cached releases are still available.	Unele verificări au eșuat. Versiunile din cache rămân disponibile.
+	No complete online check yet.	Încă nu există o verificare online completă.
+	Last complete check: {time}	Ultima verificare completă: {time}
+	{count} repositories could not be checked; cached versions may be outdated.	{count} repozitorii nu au putut fi verificate; versiunile din cache pot fi depășite.
+	GitHub API limit reached. Retry after the quota resets, or launch with GH_TOKEN / GITHUB_TOKEN.	Limita API GitHub a fost atinsă. Reîncearcă după resetare sau pornește cu GH_TOKEN / GITHUB_TOKEN.
+	Not installed	Neinstalată
+	Managed outside automatic updates	Gestionată în afara actualizărilor automate
+	New prerelease · enable prereleases to compare	Versiune preliminară nouă · activează versiunile preliminare pentru comparare
+	New release · no matching supported package	Versiune nouă · fără pachet compatibil acceptat
+	No automatic update candidate	Nicio actualizare automată propusă
+	Web edition · WebAssembly	Ediție web · WebAssembly
+	Browser mode: browse releases and download packages. Installing apps, system fonts and MCP connections requires Craft Hub desktop.	Mod browser: consultă versiunile și descarcă pachete. Instalarea aplicațiilor, fonturilor de sistem și conexiunilor MCP necesită Craft Hub desktop.
+	GitHub API limit reached. Wait for the quota reset; release-page links still work.	Limita API GitHub a fost atinsă. Așteaptă resetarea cotei; linkurile către paginile versiunilor funcționează în continuare.
+	Browser storage unavailable; changes may not survive a reload.	Stocarea în browser nu este disponibilă; modificările se pot pierde la reîncărcare.
+	No cached releases yet	Încă nu există versiuni în cache
+	Package filters describe download targets, not this browser's installation compatibility.	Filtrele pachetelor descriu platformele de descărcare, nu compatibilitatea instalării în acest browser.
+	Browser font previews and downloads are available on Google Fonts. System installation requires Craft Hub desktop.	Previzualizarea și descărcarea fonturilor sunt disponibile pe Google Fonts. Instalarea în sistem necesită Craft Hub desktop.
+	Open Google Fonts ↗	Deschide Google Fonts ↗
+	Local MCP uses stdio and requires the desktop app. This website cannot modify Codex settings or launch local servers.	MCP local folosește stdio și necesită aplicația desktop. Acest site nu poate modifica setările Codex sau porni servere locale.
+# GitHub account and rate limits
+# Background operation and update checks
+	Settings	Setări
+	Show	Arată
+	Quit	Ieșire
+	Quit Craft Hub	Închide Craft Hub
+	Automatic update checks	Verificare automată a actualizărilor
+	Every hour	La fiecare oră
+	Every 6 hours	La fiecare 6 ore
+	Every 12 hours	La fiecare 12 ore
+	Every day	În fiecare zi
+	Every week	În fiecare săptămână
+	Disabled	Dezactivat
+	Checks run at startup and at this interval while Craft Hub is running, including in the system tray.	Verificările se fac la pornire și la acest interval cât timp Craft Hub rulează, inclusiv în zona de notificare.
+	Disabled stops startup and periodic release checks. Check now remains available. Updates are never installed automatically.	Dezactivat oprește verificările la pornire și cele periodice. „Verifică acum” rămâne disponibil. Actualizările nu se instalează niciodată automat.
+	System tray	Zona de notificare
+	Closing the window keeps Craft Hub in the system tray. Right-click the icon for Show, About or Quit.	Închiderea ferestrei păstrează Craft Hub în zona de notificare. Click dreapta pe pictogramă pentru Arată, Despre sau Ieșire.
+	System tray unavailable. Closing the window will exit Craft Hub.	Zona de notificare nu este disponibilă. Închiderea ferestrei va opri Craft Hub.
+	Finishing the current operation before quitting…	Se finalizează operația curentă înainte de închidere…
+	Already signed in on GitHub? Continue with your account, then enter the code from Craft Hub.	Ești deja conectat pe GitHub? Continuă cu contul tău, apoi introdu codul din Craft Hub.
+	Start sign-in to receive a code.	Pornește conectarea pentru a primi un cod.
+	GitHub profile	Profil GitHub
+	Connect with GitHub	Conectare cu GitHub
+	GitHub API limit reached	Limita API GitHub a fost atinsă
+	GitHub account	Cont GitHub
+	Connected through GH_TOKEN / GITHUB_TOKEN.	Conectat prin GH_TOKEN / GITHUB_TOKEN.
+	Session saved in the system keyring.	Sesiune salvată în managerul securizat de credențiale al sistemului.
+	Session is kept in memory until Craft Hub closes.	Sesiunea este păstrată în memorie până la închiderea Craft Hub.
+	Connect on GitHub. Craft Hub never asks for your password.	Autentificarea se face pe GitHub. Craft Hub nu îți cere niciodată parola.
+	Only public profile and public releases are needed; no repository write access.	Sunt necesare doar profilul și versiunile publice; fără drept de scriere în repository-uri.
+	Enter this code on GitHub:	Introdu acest cod pe GitHub:
+	Copy code	Copiază codul
+	Open GitHub to authorize	Deschide GitHub pentru autorizare
+	Code expires in {time}	Codul expiră în {time}
+	Cancel sign-in	Anulează conectarea
+	Remember on this device	Păstrează sesiunea pe acest dispozitiv
+	Contacting GitHub…	Se contactează GitHub…
+	Connected to GitHub.	Conectat la GitHub.
+	Refresh account status	Actualizează starea contului
+	Log out of GitHub	Deconectare de la GitHub
+	Logout removes this app's saved session. To revoke access everywhere, use GitHub permissions.	Deconectarea șterge sesiunea salvată a aplicației. Pentru revocarea accesului peste tot, folosește permisiunile GitHub.
+	Manage GitHub permissions	Gestionează permisiunile GitHub
+	Public IP: {ip}	IP public: {ip}
+	IP lookup contacts ipify only when requested, without your GitHub token. VPN/proxy routing may differ from GitHub.	IP-ul se verifică prin ipify doar la cerere, fără tokenul GitHub. Prin VPN/proxy, ruta poate diferi de cea către GitHub.
+	Detect public IP	Detectează IP-ul public
+	Standard allowance: 5,000 requests/hour per account, not per IP.	Cota standard: 5.000 de cereri/oră pe cont, nu pe IP.
+	Anonymous allowance: 60 requests/hour per public IP.	Cota fără autentificare: 60 de cereri/oră pe IP public.
+	GitHub reports {used}/{limit} requests used; {remaining} remaining.	GitHub raportează {used}/{limit} cereri utilizate; {remaining} rămase.
+	Quota resets in {time}	Cota se resetează în {time}
+	Reset time reached. Check again to obtain the new allowance.	Momentul resetării a fost atins. Verifică din nou pentru noua cotă.
+	GitHub also requires a retry pause: {time}	GitHub impune și o pauză înainte de reîncercare: {time}
+	Live quota and reset time have not been obtained yet.	Cota curentă și momentul resetării nu au fost obținute încă.
+	GitHub account service is unavailable.	Serviciul pentru contul GitHub nu este disponibil.
+	System keyring is unavailable. Sign-in will last only for this session.	Managerul securizat de credențiale nu este disponibil. Conectarea se păstrează doar în sesiunea curentă.
+	Saved GitHub session is invalid. Connect again.	Sesiunea GitHub salvată nu este validă. Conectează-te din nou.
+	GitHub session expired. Connect again.	Sesiunea GitHub a expirat. Conectează-te din nou.
+	Signed out here, but the saved session could not be removed. Unlock the keyring and retry logout, or revoke access on GitHub.	Te-ai deconectat aici, dar sesiunea salvată nu a putut fi ștearsă. Deblochează managerul de credențiale și repetă deconectarea sau revocă accesul pe GitHub.
+	Environment credentials are disabled until Craft Hub restarts.	Credențialele din variabilele de mediu sunt dezactivate până la repornirea Craft Hub.
+	The saved GitHub session could not be removed from the system keyring.	Sesiunea GitHub salvată nu a putut fi ștearsă din managerul securizat de credențiale.
+	Could not contact the authentication service. Please retry.	Serviciul de autentificare nu a putut fi contactat. Încearcă din nou.
+	Could not read the authentication response.	Răspunsul de autentificare nu a putut fi citit.
+	Authentication response exceeds the safety limit.	Răspunsul de autentificare depășește limita de siguranță.
+	Could not verify the GitHub account. Please retry or connect again.	Contul GitHub nu a putut fi verificat. Reîncearcă sau conectează-te din nou.
+	Invalid GitHub profile response.	Răspuns nevalid pentru profilul GitHub.
+	Could not read GitHub quota. Please retry.	Cota GitHub nu a putut fi citită. Încearcă din nou.
+	GitHub could not start sign-in. Check that Device Flow is enabled.	GitHub nu a putut porni conectarea. Verifică dacă Device Flow este activat.
+	Invalid GitHub sign-in response.	Răspuns nevalid pentru conectarea GitHub.
+	GitHub sign-in cancelled.	Conectarea GitHub a fost anulată.
+	GitHub sign-in code expired. Try again.	Codul de conectare GitHub a expirat. Încearcă din nou.
+	GitHub sign-in was declined.	Autorizarea GitHub a fost refuzată.
+	GitHub sign-in failed. Please retry.	Conectarea GitHub a eșuat. Încearcă din nou.
+	GitHub sign-in service is unavailable. Please retry.	Serviciul de conectare GitHub nu este disponibil. Încearcă din nou.
+	Invalid GitHub token response.	Răspuns nevalid pentru tokenul GitHub.
+	GitHub could not renew the session. Please connect again.	GitHub nu a putut reînnoi sesiunea. Conectează-te din nou.
+	Unexpected GitHub permissions. Revoke the old Craft Hub grant and connect again.	Permisiuni GitHub neașteptate. Revocă autorizarea Craft Hub anterioară și conectează-te din nou.
+	Invalid GitHub token expiry.	Expirarea tokenului GitHub nu este validă.
+	Could not detect the public IP address.	Adresa IP publică nu a putut fi detectată.
+	Invalid public IP response.	Răspuns nevalid pentru IP-ul public.
+	Connect Craft CLIs to your AI clients through MCP.	Conectează aplicațiile Craft la clienții AI prin MCP.
+	Connections use local stdio processes. Restart the selected client after changes.	Conexiunile folosesc procese locale stdio. Repornește clientul selectat după modificări.
+	MCP client	Client MCP
+	Desktop, CLI and IDE variants share settings where supported. Project settings may override them.	Variantele desktop, CLI și IDE folosesc setări comune unde sunt acceptate. Setările proiectului le pot suprascrie.
+	Configured. Restart the client after changes.	Configurat. Repornește clientul după modificări.
+	Client or MCP CLI unavailable; hover for details.	Clientul sau CLI-ul MCP nu este disponibil; treci cursorul pentru detalii.
+	Reconnect	Reconectează
+	Connect	Conectează
+	Configure {app} in {client}? A scoped backup will be created.	Configurezi {app} în {client}? Se va crea o copie de siguranță a intrării modificate.
+	Disconnect {app} from {client}?	Deconectezi {app} de la {client}?
+	Font preview: {family}	Previzualizare font: {family}
+	Preview only. Installation is unchanged.	Doar previzualizare. Instalarea rămâne neschimbată.
+	Loading font preview…	Se încarcă previzualizarea fontului…
+	Retry preview	Reîncearcă previzualizarea
+	ArtCraftX has no published Linux package yet. The terminal clones its public source and starts the official development launcher.	ArtCraftX nu are încă un pachet Linux publicat. Terminalul clonează sursa publică și pornește launcherul oficial de dezvoltare.
+	The source launcher may download dependencies. Craft Hub does not install system packages automatically.	Launcherul sursă poate descărca dependențe. Craft Hub nu instalează automat pachete de sistem.
+	Copy setup command	Copiază comanda de configurare
+	Open setup terminal	Deschide terminalul de configurare
+	Setup command copied. Paste it into a terminal to continue.	Comanda de configurare a fost copiată. Lipește-o într-un terminal pentru a continua.
+	ArtCraftX setup terminal opened. Follow its output; Craft Hub did not install a package.	Terminalul de configurare ArtCraftX este deschis. Urmărește ieșirea; Craft Hub nu a instalat un pachet.

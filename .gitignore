@@ -1,0 +1,5 @@
+target/
+*.log
+.DS_Store
+# dist/web is a build artefact; dist/ itself holds the release packages and is committed.
+dist/web/

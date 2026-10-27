@@ -1,0 +1,323 @@
+# Craft-compatible TSV: context<TAB>English source<TAB>translation
+# Keep EN and RO keys and named placeholders synchronized in every change.
+	‘Published’ means a GitHub release, not guaranteed stability. Versions 0.x are still in development.	‘Published’ means a GitHub release, not guaranteed stability. Versions 0.x are still in development.
+	{app} · releases and installations	{app} · releases and installations
+	{count} apps detected	{count} apps detected
+	{count} families	{count} families
+	↑  Update available	↑  Update available
+	↻  Check now	↻  Check now
+	{count} apps · photography, design, video, audio and documents	{count} apps · photography, design, video, audio and documents
+	Interface design, components and prototyping	Interface design, components and prototyping
+	Alpha · check release notes	Alpha · check release notes
+	A home for everything you create.	A home for everything you create.
+	Aa Bb Cc	Aa Bb Cc
+	Add the {app} MCP server to Codex? A backup will be created.	Add the {app} MCP server to Codex? A backup will be created.
+	AI creation	AI creation
+	All	All
+	All categories	All categories
+	All users	All users
+	An independent manager, built in Rust.	An independent manager, built in Rust.
+	An unknown local version is not automatically considered up to date.	An unknown local version is not automatically considered up to date.
+	AppImage, DEB and other installations are detected locally.	AppImage, DEB and other installations are detected locally.
+	Apps	Apps
+	Audio	Audio
+	Audio editing and music production	Audio editing and music production
+	Availability: check releases	Availability: check releases
+	Cancel	Cancel
+	Catalog checked.	Catalog checked.
+	Change the filter or check the catalog again.	Change the filter or check the catalog again.
+	Compare local versions with compatible packages published on GitHub.	Compare local versions with compatible packages published on GitHub.
+	Computer-aided design and technical drawing	Computer-aided design and technical drawing
+	Confirm action	Confirm action
+	Connect Craft CLIs to Codex through MCP to work with the same apps.	Connect Craft CLIs to Codex through MCP to work with the same apps.
+	Connect to Codex	Connect to Codex
+	Connected	Connected
+	Connected. Restart Codex after changes.	Connected. Restart Codex after changes.
+	Connections use local stdio processes. Restart your Codex session after changes.	Connections use local stdio processes. Restart your Codex session after changes.
+	Continue	Continue
+	Craft Hub	Craft Hub
+	Design	Design
+	Details ↗	Details ↗
+	Detected versions are up to date.	Detected versions are up to date.
+	Disconnect	Disconnect
+	Disconnect {app} from Codex?	Disconnect {app} from Codex?
+	Discover, install and keep your Craft apps up to date.	Discover, install and keep your Craft apps up to date.
+	Display	Display
+	Documents	Documents
+	Downloading fonts and license…	Downloading fonts and license…
+	Downloading the font preview…	Downloading the font preview…
+	Early experimental release · builds forthcoming	Early experimental release · builds forthcoming
+	Follow system	Follow system
+	Fresh updates. Ready to create.	Fresh updates. Ready to create.
+	From first idea to final detail.	From first idea to final detail.
+	Give your idea some character.	Give your idea some character.
+	Google Fonts	Google Fonts
+	Google Fonts, installed for your user and available in desktop apps.	Google Fonts, installed for your user and available in desktop apps.
+	Handwriting	Handwriting
+	IDE for interactive AI image and video creation	IDE for interactive AI image and video creation
+	Ideas taking shape.	Ideas taking shape.
+	In development · check release notes	In development · check release notes
+	Include prereleases	Include prereleases
+	Install	Install
+	Install {app} {version} ({format})? {authorization}	Install {app} {version} ({format})? {authorization}
+	Install family	Install family
+	Install this version	Install this version
+	Install using this format's package manager	Install using this format's package manager
+	Installed	Installed
+	Installed by Hub	Installed by Hub
+	Installed on this computer	Installed on this computer
+	Installed only	Installed only
+	Interface language	Interface language
+	Inventory loaded. Automatic online checks run hourly.	Inventory loaded. Automatic online checks run hourly.
+	Loading Google Fonts families…	Loading Google Fonts families…
+	Local + GitHub	Local + GitHub
+	Local inventory	Local inventory
+	Local inventory refreshed.	Local inventory refreshed.
+	MCP integrations	MCP integrations
+	MCP support will be verified when connecting.	MCP support will be verified when connecting.
+	Minimal AI creation app for images, video, audio and 3D	Minimal AI creation app for images, video, audio and 3D
+	Monospace	Monospace
+	More families	More families
+	Motion graphics and visual effects	Motion graphics and visual effects
+	No apps in this selection.	No apps in this selection.
+	No cached releases. Check the catalog now.	No cached releases. Check the catalog now.
+	No compatible updates detected.	No compatible updates detected.
+	No compatible updates found. Unknown versions need a manual check.	No compatible updates found. Unknown versions need a manual check.
+	No font families to display yet.	No font families to display yet.
+	No supported installed MCP CLI detected.	No supported installed MCP CLI detected.
+	Official packages · choose your version and format	Official packages · choose your version and format
+	Official repository ↗	Official repository ↗
+	ON THIS DEVICE	ON THIS DEVICE
+	Online data unavailable	Online data unavailable
+	Open	Open
+	Operation completed. Hover for details.	Operation completed. Hover for details.
+	Operation failed. Hover for details.	Operation failed. Hover for details.
+	Original fonts + their licenses	Original fonts + their licenses
+	Other system / architecture	Other system / architecture
+	Package ↗	Package ↗
+	Page layout, publishing and visual design	Page layout, publishing and visual design
+	PDF editing and document tools	PDF editing and document tools
+	Photo editing, layered images and PSD documents	Photo editing, layered images and PSD documents
+	Photography	Photography
+	Preparing the operation…	Preparing the operation…
+	Prerelease	Prerelease
+	Preview font	Preview font
+	Preview loaded. Font installation was not changed.	Preview loaded. Font installation was not changed.
+	Published	Published
+	Published releases ({count})	Published releases ({count})
+	RAW photography and digital development	RAW photography and digital development
+	Ready. Nothing is installed without your request.	Ready. Nothing is installed without your request.
+	Release notes	Release notes
+	Release on GitHub ↗	Release on GitHub ↗
+	Remove	Remove
+	Remove the {family} family installed by Craft Hub?	Remove the {family} family installed by Craft Hub?
+	Sans Serif	Sans Serif
+	Scan this computer again	Scan this computer again
+	Search font families…	Search font families…
+	Search the Craft collection…	Search the Craft collection…
+	Serif	Serif
+	Slides and presentations	Slides and presentations
+	Spreadsheets and data processing	Spreadsheets and data processing
+	storytold projects ↗	storytold projects ↗
+	Temporary sample in the interface font	Temporary sample in the interface font
+	THE CRAFT COLLECTION	THE CRAFT COLLECTION
+	The system will request administrator authorization.	The system will request administrator authorization.
+	Uninstall	Uninstall
+	Uninstall {app} ({format}) from {path}? Documents and preferences are preserved.	Uninstall {app} ({format}) from {path}? Documents and preferences are preserved.
+	Unknown	Unknown
+	Unknown version	Unknown version
+	Update	Update
+	Update {app} to {version} ({format})?	Update {app} to {version} ({format})?
+	Update {count} installations in their current format?	Update {count} installations in their current format?
+	Update all	Update all
+	Updates	Updates
+	Use ‘Check now’ to load the catalog or change your search.	Use ‘Check now’ to load the catalog or change your search.
+	Vector illustration and SVG design	Vector illustration and SVG design
+	Video	Video
+	Video editing and filmmaking	Video editing and filmmaking
+	View releases	View releases
+	What's new	What's new
+	Word processing and formatted documents	Word processing and formatted documents
+	Working…	Working…
+	YOUR CREATIVE SPACE	YOUR CREATIVE SPACE
+	Your tools. Your agent's tools.	Your tools. Your agent's tools.
+	Your user only	Your user only
+	Display theme	Display theme
+	Install separately	Install separately
+	Use system setting	Use system setting
+	Light gray	Light gray
+	Dark gray	Dark gray
+	Install {app} {version}	Install {app} {version}
+	Install as a separate version	Install as a separate version
+	Replace the primary installation	Replace the primary installation
+	Keeps other versions installed. Separate versions are excluded from Update all.	Keeps other versions installed. Separate versions are excluded from Update all.
+	Settings and plugins	Settings and plugins
+	Copy from	Copy from
+	Start with a clean profile	Start with a clean profile
+	Also copy plugins and extensions	Also copy plugins and extensions
+	Copies recognized app folders from XDG config, data and state. The source remains unchanged. Close the source app before copying.	Copies recognized app folders from XDG config, data and state. The source remains unchanged. Close the source app before copying.
+	Older versions may not understand newer settings or plugins. External plugin locations and non-XDG settings are not migrated; this profile is not a sandbox.	Older versions may not understand newer settings or plugins. External plugin locations and non-XDG settings are not migrated; this profile is not a sandbox.
+	Removing a separate version retains its profile. Reinstalling the same version reuses that profile.	Removing a separate version retains its profile. Reinstalling the same version reuses that profile.
+	Replaces the primary executable, with a backup. Existing settings remain in place. Choosing an older release is a downgrade.	Replaces the primary executable, with a backup. Existing settings remain in place. Choosing an older release is a downgrade.
+	DEB packages cannot coexist under the same package name. Choose AppImage for a separate version.	DEB packages cannot coexist under the same package name. Choose AppImage for a separate version.
+	Separate version · pinned	Separate version · pinned
+	About Craft Hub	About Craft Hub
+	About	About
+	Contributors	Contributors
+	Models	Models
+	Version {version}	Version {version}
+	Close	Close
+	Credits included with this build.	Credits included with this build.
+	Your creative tools, in one place.	Your creative tools, in one place.
+	A free, open-source desktop manager for Craft apps, updates, Google Fonts and local MCP connections. Built in Rust with egui/eframe.	A free, open-source desktop manager for Craft apps, updates, Google Fonts and local MCP connections. Built in Rust with egui/eframe.
+	An independent project. Not an official ArtCraft or Adobe product.	An independent project. Not an official ArtCraft or Adobe product.
+	Project maintainer on GitHub ↗	Project maintainer on GitHub ↗
+	MIT License · Copyright © 2026 Craft Hub contributors	MIT License · Copyright © 2026 Craft Hub contributors
+	Licenses and acknowledgements	Licenses and acknowledgements
+	Craft Hub: MIT. Interface font: Outfit, SIL Open Font License 1.1. Craft app icons and dependencies retain their respective licenses.	Craft Hub: MIT. Interface font: Outfit, SIL Open Font License 1.1. Craft app icons and dependencies retain their respective licenses.
+	Craft Hub license (original English text)	Craft Hub license (original English text)
+	Third-party notices (original English text)	Third-party notices (original English text)
+	Outfit font license (original English text)	Outfit font license (original English text)
+	Project author and maintainer	Project author and maintainer
+	Username	Username
+	Display name	Display name
+	Real name	Real name
+	AI development credits	AI development credits
+	Model attribution supplied by the project maintainer.	Model attribution supplied by the project maintainer.
+	Development assistance	Development assistance
+	These are development credits, not a model selector. Craft Hub does not connect to an AI model from this tab.	These are development credits, not a model selector. Craft Hub does not connect to an AI model from this tab.
+
+	Dark green	Dark green
+	Latest published: {version} · {date}	Latest published: {version} · {date}
+	Date unavailable	Date unavailable
+	Refresh release history	Refresh release history
+	Loading release history…	Loading release history…
+	History loads only for this app. Cached releases remain available if the check fails.	History loads only for this app. Cached releases remain available if the check fails.
+	History check failed; showing cached releases.	History check failed; showing cached releases.
+	Size unavailable	Size unavailable
+	Update status is incomplete.	Update status is incomplete.
+	Published releases · all apps	Published releases · all apps
+	Repository commits and tags without a published release are not installable updates.	Repository commits and tags without a published release are not installable updates.
+	No published release	No published release
+	GitHub releases ↗	GitHub releases ↗
+	Cached data · online check failed	Cached data · online check failed
+	Check warning · hover for details	Check warning · hover for details
+	Showing {count} of {total} apps	Showing {count} of {total} apps
+	Show all apps	Show all apps
+	Some checks failed. Cached releases are still available.	Some checks failed. Cached releases are still available.
+	No complete online check yet.	No complete online check yet.
+	Last complete check: {time}	Last complete check: {time}
+	{count} repositories could not be checked; cached versions may be outdated.	{count} repositories could not be checked; cached versions may be outdated.
+	GitHub API limit reached. Retry after the quota resets, or launch with GH_TOKEN / GITHUB_TOKEN.	GitHub API limit reached. Retry after the quota resets, or launch with GH_TOKEN / GITHUB_TOKEN.
+	Not installed	Not installed
+	Managed outside automatic updates	Managed outside automatic updates
+	New prerelease · enable prereleases to compare	New prerelease · enable prereleases to compare
+	New release · no matching supported package	New release · no matching supported package
+	No automatic update candidate	No automatic update candidate
+	Web edition · WebAssembly	Web edition · WebAssembly
+	Browser mode: browse releases and download packages. Installing apps, system fonts and MCP connections requires Craft Hub desktop.	Browser mode: browse releases and download packages. Installing apps, system fonts and MCP connections requires Craft Hub desktop.
+	GitHub API limit reached. Wait for the quota reset; release-page links still work.	GitHub API limit reached. Wait for the quota reset; release-page links still work.
+	Browser storage unavailable; changes may not survive a reload.	Browser storage unavailable; changes may not survive a reload.
+	No cached releases yet	No cached releases yet
+	Package filters describe download targets, not this browser's installation compatibility.	Package filters describe download targets, not this browser's installation compatibility.
+	Browser font previews and downloads are available on Google Fonts. System installation requires Craft Hub desktop.	Browser font previews and downloads are available on Google Fonts. System installation requires Craft Hub desktop.
+	Open Google Fonts ↗	Open Google Fonts ↗
+	Local MCP uses stdio and requires the desktop app. This website cannot modify Codex settings or launch local servers.	Local MCP uses stdio and requires the desktop app. This website cannot modify Codex settings or launch local servers.
+# GitHub account and rate limits
+# Background operation and update checks
+	Settings	Settings
+	Show	Show
+	Quit	Quit
+	Quit Craft Hub	Quit Craft Hub
+	Automatic update checks	Automatic update checks
+	Every hour	Every hour
+	Every 6 hours	Every 6 hours
+	Every 12 hours	Every 12 hours
+	Every day	Every day
+	Every week	Every week
+	Disabled	Disabled
+	Checks run at startup and at this interval while Craft Hub is running, including in the system tray.	Checks run at startup and at this interval while Craft Hub is running, including in the system tray.
+	Disabled stops startup and periodic release checks. Check now remains available. Updates are never installed automatically.	Disabled stops startup and periodic release checks. Check now remains available. Updates are never installed automatically.
+	System tray	System tray
+	Closing the window keeps Craft Hub in the system tray. Right-click the icon for Show, About or Quit.	Closing the window keeps Craft Hub in the system tray. Right-click the icon for Show, About or Quit.
+	System tray unavailable. Closing the window will exit Craft Hub.	System tray unavailable. Closing the window will exit Craft Hub.
+	Finishing the current operation before quitting…	Finishing the current operation before quitting…
+	Already signed in on GitHub? Continue with your account, then enter the code from Craft Hub.	Already signed in on GitHub? Continue with your account, then enter the code from Craft Hub.
+	Start sign-in to receive a code.	Start sign-in to receive a code.
+	GitHub profile	GitHub profile
+	Connect with GitHub	Connect with GitHub
+	GitHub API limit reached	GitHub API limit reached
+	GitHub account	GitHub account
+	Connected through GH_TOKEN / GITHUB_TOKEN.	Connected through GH_TOKEN / GITHUB_TOKEN.
+	Session saved in the system keyring.	Session saved in the system keyring.
+	Session is kept in memory until Craft Hub closes.	Session is kept in memory until Craft Hub closes.
+	Connect on GitHub. Craft Hub never asks for your password.	Connect on GitHub. Craft Hub never asks for your password.
+	Only public profile and public releases are needed; no repository write access.	Only public profile and public releases are needed; no repository write access.
+	Enter this code on GitHub:	Enter this code on GitHub:
+	Copy code	Copy code
+	Open GitHub to authorize	Open GitHub to authorize
+	Code expires in {time}	Code expires in {time}
+	Cancel sign-in	Cancel sign-in
+	Remember on this device	Remember on this device
+	Contacting GitHub…	Contacting GitHub…
+	Connected to GitHub.	Connected to GitHub.
+	Refresh account status	Refresh account status
+	Log out of GitHub	Log out of GitHub
+	Logout removes this app's saved session. To revoke access everywhere, use GitHub permissions.	Logout removes this app's saved session. To revoke access everywhere, use GitHub permissions.
+	Manage GitHub permissions	Manage GitHub permissions
+	Public IP: {ip}	Public IP: {ip}
+	IP lookup contacts ipify only when requested, without your GitHub token. VPN/proxy routing may differ from GitHub.	IP lookup contacts ipify only when requested, without your GitHub token. VPN/proxy routing may differ from GitHub.
+	Detect public IP	Detect public IP
+	Standard allowance: 5,000 requests/hour per account, not per IP.	Standard allowance: 5,000 requests/hour per account, not per IP.
+	Anonymous allowance: 60 requests/hour per public IP.	Anonymous allowance: 60 requests/hour per public IP.
+	GitHub reports {used}/{limit} requests used; {remaining} remaining.	GitHub reports {used}/{limit} requests used; {remaining} remaining.
+	Quota resets in {time}	Quota resets in {time}
+	Reset time reached. Check again to obtain the new allowance.	Reset time reached. Check again to obtain the new allowance.
+	GitHub also requires a retry pause: {time}	GitHub also requires a retry pause: {time}
+	Live quota and reset time have not been obtained yet.	Live quota and reset time have not been obtained yet.
+	GitHub account service is unavailable.	GitHub account service is unavailable.
+	System keyring is unavailable. Sign-in will last only for this session.	System keyring is unavailable. Sign-in will last only for this session.
+	Saved GitHub session is invalid. Connect again.	Saved GitHub session is invalid. Connect again.
+	GitHub session expired. Connect again.	GitHub session expired. Connect again.
+	Signed out here, but the saved session could not be removed. Unlock the keyring and retry logout, or revoke access on GitHub.	Signed out here, but the saved session could not be removed. Unlock the keyring and retry logout, or revoke access on GitHub.
+	Environment credentials are disabled until Craft Hub restarts.	Environment credentials are disabled until Craft Hub restarts.
+	The saved GitHub session could not be removed from the system keyring.	The saved GitHub session could not be removed from the system keyring.
+	Could not contact the authentication service. Please retry.	Could not contact the authentication service. Please retry.
+	Could not read the authentication response.	Could not read the authentication response.
+	Authentication response exceeds the safety limit.	Authentication response exceeds the safety limit.
+	Could not verify the GitHub account. Please retry or connect again.	Could not verify the GitHub account. Please retry or connect again.
+	Invalid GitHub profile response.	Invalid GitHub profile response.
+	Could not read GitHub quota. Please retry.	Could not read GitHub quota. Please retry.
+	GitHub could not start sign-in. Check that Device Flow is enabled.	GitHub could not start sign-in. Check that Device Flow is enabled.
+	Invalid GitHub sign-in response.	Invalid GitHub sign-in response.
+	GitHub sign-in cancelled.	GitHub sign-in cancelled.
+	GitHub sign-in code expired. Try again.	GitHub sign-in code expired. Try again.
+	GitHub sign-in was declined.	GitHub sign-in was declined.
+	GitHub sign-in failed. Please retry.	GitHub sign-in failed. Please retry.
+	GitHub sign-in service is unavailable. Please retry.	GitHub sign-in service is unavailable. Please retry.
+	Invalid GitHub token response.	Invalid GitHub token response.
+	GitHub could not renew the session. Please connect again.	GitHub could not renew the session. Please connect again.
+	Unexpected GitHub permissions. Revoke the old Craft Hub grant and connect again.	Unexpected GitHub permissions. Revoke the old Craft Hub grant and connect again.
+	Invalid GitHub token expiry.	Invalid GitHub token expiry.
+	Could not detect the public IP address.	Could not detect the public IP address.
+	Invalid public IP response.	Invalid public IP response.
+	Connect Craft CLIs to your AI clients through MCP.	Connect Craft CLIs to your AI clients through MCP.
+	Connections use local stdio processes. Restart the selected client after changes.	Connections use local stdio processes. Restart the selected client after changes.
+	MCP client	MCP client
+	Desktop, CLI and IDE variants share settings where supported. Project settings may override them.	Desktop, CLI and IDE variants share settings where supported. Project settings may override them.
+	Configured. Restart the client after changes.	Configured. Restart the client after changes.
+	Client or MCP CLI unavailable; hover for details.	Client or MCP CLI unavailable; hover for details.
+	Reconnect	Reconnect
+	Connect	Connect
+	Configure {app} in {client}? A scoped backup will be created.	Configure {app} in {client}? A scoped backup will be created.
+	Disconnect {app} from {client}?	Disconnect {app} from {client}?
+	Font preview: {family}	Font preview: {family}
+	Preview only. Installation is unchanged.	Preview only. Installation is unchanged.
+	Loading font preview…	Loading font preview…
+	Retry preview	Retry preview
+	ArtCraftX has no published Linux package yet. The terminal clones its public source and starts the official development launcher.	ArtCraftX has no published Linux package yet. The terminal clones its public source and starts the official development launcher.
+	The source launcher may download dependencies. Craft Hub does not install system packages automatically.	The source launcher may download dependencies. Craft Hub does not install system packages automatically.
+	Copy setup command	Copy setup command
+	Open setup terminal	Open setup terminal
+	Setup command copied. Paste it into a terminal to continue.	Setup command copied. Paste it into a terminal to continue.
+	ArtCraftX setup terminal opened. Follow its output; Craft Hub did not install a package.	ArtCraftX setup terminal opened. Follow its output; Craft Hub did not install a package.

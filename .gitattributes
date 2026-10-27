@@ -1,0 +1,5 @@
+# Preserve the bundled upstream license byte-for-byte, including its whitespace.
+assets/Outfit-OFL.txt -whitespace
+# Third-party fonts.
+assets/*.ttf linguist-vendored
+assets/Outfit-OFL.txt linguist-vendored

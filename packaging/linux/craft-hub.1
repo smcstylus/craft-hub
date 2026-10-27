@@ -1,0 +1,81 @@
+.TH CRAFT-HUB 1 "October 2026" "Craft Hub" "User Commands"
+.SH NAME
+craft-hub \- manage the Craft applications, Google Fonts and MCP connections
+.SH SYNOPSIS
+.B craft-hub
+.RI [ COMMAND " [" ARGUMENTS ]]
+.SH DESCRIPTION
+.B craft-hub
+is an independent, unofficial desktop manager for the storytold Craft
+applications. Without a command it opens the window: application catalog,
+release history, local installations, updates, Google Fonts and MCP
+connections.
+.PP
+Every command prints JSON and shares its implementation with the window and the
+MCP server. Nothing is installed, updated or removed automatically.
+.SH COMMANDS
+.TP
+.B list
+Local inventory and cached releases.
+.TP
+.B refresh " [--prereleases]"
+Check the official releases (latest stable only by default).
+.TP
+.BI releases " APP " "[--refresh]"
+Cached releases of one application; \fB--refresh\fR loads its full history.
+.TP
+.BI install " APP TAG ASSET"
+Install the exact selected release.
+.TP
+.BI install-parallel " APP TAG ASSET " "[SOURCE_PATH] [--copy-plugins]"
+Install a release as a separate version with a clean or copied profile.
+.TP
+.BI launch " APP PATH"
+Launch the selected installation.
+.TP
+.BI uninstall " APP PATH"
+Remove the selected installation.
+.TP
+.B fonts, fonts-refresh
+Show or refresh the cached Google Fonts catalog.
+.TP
+.BI font-install " ID" ", " font-uninstall " ID"
+Install or remove a managed font family.
+.TP
+.B integrations \fR[\fICLIENT\fR]
+MCP connection status.
+.TP
+.B connect \fIAPP\fR [\fICLIENT\fR], disconnect \fIAPP\fR [\fICLIENT\fR]
+Connect or disconnect an MCP server in Codex (default), claude-code,
+claude-desktop or kilo.
+.TP
+.B language \fR[\fBauto\fR|\fBen\fR|\fBro\fR]
+Read or save the interface language.
+.TP
+.B mcp
+Run the MCP server on standard input and output.
+.TP
+.B --version, --help
+Print the version or the full command list.
+.SH FILES
+.TP
+.I ~/.config/craft-hub/settings.json
+Language, theme and update-check preferences.
+.TP
+.I ~/.local/share/craft-hub/
+Manager data, cached releases and font backups.
+.TP
+.I ~/.cache/craft-hub/
+Font catalog and preview cache.
+.TP
+.I ~/.local/share/fonts/craft-hub/
+Fonts installed by Craft Hub.
+.TP
+.I ~/Applications/ArtCraft/
+Craft AppImages installed by Craft Hub.
+.SH SEE ALSO
+Documentation: https://github.com/smcstylus/craft-hub
+.SH AUTHOR
+Mihai Calin Simion <simion.mihai.calin@gmail.com>, https://smcstylus.com
+.SH LICENSE
+MIT, see /usr/share/doc/craft-hub/copyright.

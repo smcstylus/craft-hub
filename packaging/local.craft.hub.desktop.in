@@ -1,0 +1,20 @@
+# Craft Hub – desktop entry template.
+#
+# @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+# @copyright Copyright (c) 2026 Mihai Calin Simion
+# @license   MIT, see the LICENSE file
+# @link      https://github.com/smcstylus/craft-hub
+
+[Desktop Entry]
+Type=Application
+Name=Craft Hub
+Comment=Craft apps, updates, Google Fonts and MCP integrations
+Comment[ro]=Aplicații Craft, actualizări, Google Fonts și integrări MCP
+Exec="@BINARY@"
+TryExec=@BINARY@
+Icon=local.craft.hub
+Terminal=false
+Categories=Graphics;
+Keywords=Craft;ArtCraft;Fonts;MCP;Updates;
+StartupNotify=true
+StartupWMClass=local.craft.hub

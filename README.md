@@ -233,4 +233,6 @@ Source layout: `src/backend*` (catalog, GitHub releases, local installs), `src/f
 
 ## License
 
-MIT — see [LICENSE](LICENSE). Third-party notices are in [NOTICE](NOTICE).
+MIT. See [LICENSE](LICENSE), and [NOTICE](NOTICE) for the parts that come from others.
+
+© Mihai Calin Simion · [simion.mihai.calin@gmail.com](mailto:simion.mihai.calin@gmail.com) · [smcstylus.com](https://smcstylus.com) · [github.com/smcstylus](https://github.com/smcstylus)

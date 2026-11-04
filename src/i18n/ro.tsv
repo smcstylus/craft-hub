@@ -13,6 +13,7 @@
 	Aa Bb Cc	Aa Bb Cc
 	Add the {app} MCP server to Codex? A backup will be created.	Adaugi serverul MCP {app} în configurația Codex? Se creează un backup.
 	AI creation	Creație AI
+	3D texture painting, baking and PBR export	Pictare 3D de texturi, coacere și export PBR
 	All	Toate
 	All categories	Toate categoriile
 	All users	Toți utilizatorii
@@ -100,6 +101,7 @@
 	Photo editing, layered images and PSD documents	Editare foto, imagini cu straturi și documente PSD
 	Photography	Fotografie
 	Preparing the operation…	Se pregătește operația…
+	Procedural PBR materials with a node graph	Materiale PBR procedurale cu graf de noduri
 	Prerelease	Preliminară
 	Preview font	Previzualizează fontul
 	Preview loaded. Font installation was not changed.	Previzualizare încărcată. Instalarea fontului nu a fost modificată.

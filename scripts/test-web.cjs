@@ -15,7 +15,7 @@ const address = process.env.CRAFT_HUB_WEB_URL || 'http://127.0.0.1:8768/';
 const output = process.env.CRAFT_HUB_WEB_TEST_OUTPUT || '/tmp/craft-hub-web-test';
 const cacheKey = 'craft-hub.web.catalog.v1';
 const prefsKey = 'craft-hub.web.preferences.v1';
-const ids = ['photocraft','vectorcraft','pdfcraft','effectcraft','cadcraft','artcraft','lightcraft','filmcraft','deckcraft','soundcraft','wordcraft','gridcraft','designcraft','artcraftx','figcraft'];
+const ids = ['photocraft','vectorcraft','pdfcraft','effectcraft','cadcraft','artcraft','lightcraft','filmcraft','deckcraft','soundcraft','wordcraft','gridcraft','designcraft','artcraftx','figcraft','materialcraft','texturecraft'];
 
 class HubPage {
   constructor(page) { this.page = page; this.canvas = page.getByLabel('Craft Hub application catalog'); }
@@ -117,7 +117,7 @@ async function contextFor(browser, language, appearance, viewport={width:1340,he
       assert.equal(desktop.calls(),ids.length*4+1,'Rate limit must stop further API requests');
       assert.deepEqual(desktop.errors,[]);
       await desktop.hub.screenshot('web-rate-limit-en.png');
-      console.log(`PASS: WASM startup, all ${ids.length} apps including FigCraft, manual refresh, fresh-cache reload, hourly refresh, quota failure/cache preservation`);
+      console.log(`PASS: WASM startup, all ${ids.length} apps including MaterialCraft and TextureCraft, manual refresh, fresh-cache reload, hourly refresh, quota failure/cache preservation`);
     } finally { await desktop.context.tracing.stop({path:path.join(output,'desktop-trace.zip')}); await desktop.context.close(); }
     const lazy=await contextFor(browser,'en','dark');
     try {

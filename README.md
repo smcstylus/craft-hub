@@ -19,7 +19,7 @@
 
 <a href="media/readme/main.png"><img src="media/readme/main.png" alt="Apps screen with the Craft application cards" width="900"></a>
 
-<sub>The Apps screen: the 15 Craft applications as cards with their latest published release, an Install button and Details.</sub>
+<sub>The Apps screen: the 17 Craft applications as cards with their latest published release, an Install button and Details.</sub>
 
 Craft Hub is an independent, unofficial project. It is not an ArtCraft or Adobe product and is not affiliated with either; the Craft applications it manages belong to their respective authors.
 
@@ -27,7 +27,7 @@ Craft Hub is an independent, unofficial project. It is not an ArtCraft or Adobe 
 
 | | |
 | --- | --- |
-| 🧰 **App catalog**<br>The 15 Craft applications with categories, original icons, installed versions and every published GitHub release with its notes. | ⬆️ **Updates**<br>Semantic-version comparison against compatible releases; packages are installed only after their published SHA-256 matches. |
+| 🧰 **App catalog**<br>The 17 Craft applications with categories, original icons, installed versions and every published GitHub release with its notes. | ⬆️ **Updates**<br>Semantic-version comparison against compatible releases; packages are installed only after their published SHA-256 matches. |
 | 🔤 **Google Fonts**<br>Browse the official catalog, preview a family with your own text and install it for your user, with its license and a recoverable removal. | 🔌 **MCP connections**<br>Connect the installed Craft command-line tools, or Craft Hub itself, to Codex, Claude Code, Claude Desktop and Kilo Code. |
 | 🗂 **Parallel versions**<br>Keep several AppImage releases side by side, each with its own XDG profile. | 🌍 **English and Romanian**<br>Follows the system language or a saved choice, plus light, gray and green themes. |
 

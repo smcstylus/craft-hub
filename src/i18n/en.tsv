@@ -13,6 +13,7 @@
 	Aa Bb Cc	Aa Bb Cc
 	Add the {app} MCP server to Codex? A backup will be created.	Add the {app} MCP server to Codex? A backup will be created.
 	AI creation	AI creation
+	3D texture painting, baking and PBR export	3D texture painting, baking and PBR export
 	All	All
 	All categories	All categories
 	All users	All users
@@ -100,6 +101,7 @@
 	Photo editing, layered images and PSD documents	Photo editing, layered images and PSD documents
 	Photography	Photography
 	Preparing the operation…	Preparing the operation…
+	Procedural PBR materials with a node graph	Procedural PBR materials with a node graph
 	Prerelease	Prerelease
 	Preview font	Preview font
 	Preview loaded. Font installation was not changed.	Preview loaded. Font installation was not changed.

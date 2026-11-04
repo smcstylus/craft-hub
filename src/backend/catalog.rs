@@ -154,6 +154,22 @@ pub(super) const CATALOG: &[CatalogApp] = &[
         "Alpha · check release notes",
         true
     ),
+    app!(
+        "materialcraft",
+        "MaterialCraft",
+        "Procedural PBR materials with a node graph",
+        "Design",
+        "In development · check release notes",
+        true
+    ),
+    app!(
+        "texturecraft",
+        "TextureCraft",
+        "3D texture painting, baking and PBR export",
+        "Design",
+        "In development · check release notes",
+        true
+    ),
 ];
 
 pub(super) fn app(id: &str) -> Result<&'static CatalogApp> {
@@ -412,8 +428,10 @@ mod tests {
 
     #[test]
     fn exact_catalog_only() {
-        assert_eq!(CATALOG.len(), 15);
+        assert_eq!(CATALOG.len(), 17);
         assert!(app("photocraft").is_ok());
+        assert!(app("materialcraft").is_ok());
+        assert!(app("texturecraft").is_ok());
         for bad in ["../photocraft", "PhotoCraft", "photocraft;id", ""] {
             assert!(app(bad).is_err());
         }
